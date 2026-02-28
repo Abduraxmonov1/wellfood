@@ -1,0 +1,305 @@
+/* ===== MAIN CONTAINER ===== */
+
+.form-container {
+    background: linear-gradient(135deg, #0E1317, #111b22);
+    padding: 150px 20px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 200px;
+}
+
+/* Decorative Image */
+.svg35 {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    width: 220px;
+   height: 250px;
+}
+
+/* ===== NEWSLETTER SECTION ===== */
+
+.newsletter {
+    text-align: center;
+    color: white;
+    margin-bottom: 120px;
+}
+
+.newsletter-content {
+    max-width: 850px;
+    margin: 0 auto;
+    font-family: 'Bebas Neue';
+}
+
+.join {
+    color: #FFB936;
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.newsletter h2 {
+    font-size: 46px;
+    line-height: 1.3;
+    margin-bottom: 50px;
+}
+
+/* Input + Button */
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    max-width: 550px;
+    margin: 0 auto;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 18px 20px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.newsletter-form button {
+    padding: 18px 35px;
+    background: #EC3D08;
+    color: white;
+    font-family: 'Bebas Neue';
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background: #ff4d1c;
+}
+
+/* ===== REGISTRATION FORM ===== */
+
+.form-container form {
+    width: 380px;
+    margin: 0 auto;
+    padding: 50px 40px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Label */
+.form-container label {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+    color: #ddd;
+    gap: 8px;
+}
+
+/* Input */
+.form-container input {
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.form-container input::placeholder {
+    color: #bbb;
+}
+
+.form-container input:focus {
+    border-color: #EC3D08;
+    box-shadow: 0 0 15px rgba(236,61,8,0.4);
+}
+
+/* Button */
+.form-container button {
+    padding: 16px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(135deg, #EC3D08, #ff5a26);
+    color: white;
+    font-family: 'Bebas Neue';
+    font-size: 18px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.form-container button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(236,61,8,0.4);
+}
+
+.form-container button:active {
+    transform: scale(0.96);
+}
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: wrap; /* mobile uchun */ 
+}
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.newsletter {
+    flex: 1;
+    min-width: 500px;
+    position: relative;
+}
+
+/* Pizza joyida qolishi uchun */
+.svg35 {
+    position: absolute;
+    top: -40px;
+    left: -60px;
+    width: 220px;
+}
+
+/* RIGHT SIDE */
+.register-form {
+    flex: 1;
+    min-width: 350px;
+}
+.newsletter {
+    padding-left: 150px;
+}
+.section {
+    position: relative;
+    background: #0E1317;
+    padding: 150px 20px;
+    color: white;
+    overflow: hidden;
+}
+
+/* Pizza chapga yopishadi */
+.pizza {
+    position: absolute;
+    left: 0;
+    top: 100px;
+    width: 300px;
+}
+
+/* Tepadagi text markazda */
+.top-text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 80px;
+}
+
+.top-text .join {
+    color: #FFB936;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.top-text h2 {
+    font-size: 45px;
+    font-family: 'Bebas Neue';
+    line-height: 1.3;
+}
+
+/* Pastdagi 2 ta form */
+.forms-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* Newsletter */
+.newsletter-form {
+    display: flex;
+    width: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+}
+
+.newsletter-form button {
+    padding: 15px 25px;
+    background: #EC3D08;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Register Form */
+.register-form {
+    width: 350px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.register-form input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.register-form button {
+    padding: 14px;
+    background: #EC3D08;
+    border: none;
+    color: white;
+    font-family: 'Bebas Neue';
+    cursor: pointer;
+}
+.joinH2{
+    color: white;
+}
+
+.newsletter-content {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 50px 40px;
+    border-radius: 25px;
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+
+    
+
+    border: none;
+}
+
+.newsletter-form button:hover {
+    background: #EC3D08;
+    transform: none;
+    box-shadow: none;
+}
+.newsletter-form button {
+    transition: none;
+}

@@ -1,0 +1,87 @@
+.sec6-container{
+    background-color: #0E1317;
+    margin-top: -98px;
+}
+
+.populaR1{
+    font-family: 'Bebas Neue';
+  font-size: 22px;
+  color: #FFB936;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 100px;
+}
+
+.provide2{
+    font-family: 'Bebas Neue';
+  font-size: 50px;
+  max-width: 700px;
+  margin: 0 auto 70px;
+  text-align: center;
+  color: white;
+}
+
+.svg27{
+    margin-left: 100px;
+}  
+
+.qLeft{
+  background-color: #EC3D08;
+  width: 800px;
+  height: 430px;
+  border: 0.1px solid;
+}
+
+.need{
+  font-family: 'Bebas Neue';
+  color: #FFB936;
+  font-size: 20px;
+}
+
+.Looking{
+    font-family: 'Bebas Neue';
+    color: white;
+    font-size: 51px;
+    width: 500px;
+    margin-top: 10px;
+}
+
+.get{
+   font-family: 'Bebas Neue';
+    width: 177px;
+    height: 52px;
+    border: none;
+    background-color: #FFB936;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.6s;
+    margin-top: 30px;
+}
+.get:hover{
+  background-color: #EC3D08;
+    color: white;
+    cursor: pointer;
+    transition: 0.6s;
+    border: 1px solid #FFB936;
+}
+
+.leftText{
+  margin: auto;
+  width: 80%;
+  margin-top: 60px;
+}
+
+.QUality{
+  margin-top: 200px;
+}
+.svg28{
+  margin-left: 757px;
+  margin-top: -335px;
+  height: 430px;
+}
+
+.svg29{
+  margin-top: -300px;
+  margin-left: 660px;
+  position: absolute;
+}

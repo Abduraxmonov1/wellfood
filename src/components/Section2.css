@@ -1,0 +1,175 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.sec2{
+    width: 86%;
+    margin: auto;
+    margin-top: 150px;
+    width: 100%;
+}
+
+.svg12{
+    width: 600px;
+    margin-top: -70px;
+    margin-left: 100px;
+}
+
+.sec2-right{
+    width: 620px;
+    margin-top: -100px;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Learn{
+    color: #EC3D08;
+    border: none;
+    font-size: 25px;
+    font-family: 'Bebas Neue';
+}
+.Amazing{
+    margin-top: -10px;
+    color: #0E1317;
+    font-family: 'Bebas Neue';
+    font-size: 61px;
+}
+.welcome{
+    color: #696969;
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+.learn{
+    font-family: 'Bebas Neue';
+    width: 177px;
+    height: 52px;
+    margin-top: 50px;
+    background-color: #FFB936;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.6s;
+}
+.learn:hover{
+    background-color: #EC3D08;
+    color: white;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.Explore{
+    font-family: 'Bebas Neue';
+    color: #EC3D08;
+    font-size: 18px;
+    margin-left: 68px;
+    transition: 0.6s;
+}
+.Explore:hover{
+    text-decoration: none;
+    transition: 0.6s;
+}
+
+.sec2-left{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}       
+
+.svg13{
+    margin-top: 400px;
+}
+.svg12{
+    margin-left: 20px;
+}
+
+.app-chef{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.apple,.chef{
+    width: 270px;
+}
+
+.app-name,.chef-name{
+    font-family: 'Bebas Neue';
+    color: #0E1317;
+    font-size: 26px;
+}
+
+.app-p,.chef-p{
+    color: #696969;
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+.sec2-img{
+    width: 100% ;
+    margin-top: 150px;
+    margin-left: -63px;
+} 
+
+main{
+    width: 100%;
+}
+
+.svg16{
+    width: 106%;
+    overflow: hidden;
+}
+
+.Pizza{
+    font-family: 'Bebas Neue';
+    color: #222222;
+    font-size: 100px;
+}
+.DeliciousF{
+    font-family: 'Bebas Neue';
+    color: #EC3D08;
+    font-size: 100px;
+    display: flex;
+    gap: 40px;
+    width: max-content;
+    animation: scroll 10s linear infinite;
+}
+
+.italian{
+    overflow: hidden;
+    width: 100%;
+    margin-top: 100px;
+}
+
+
+.Pizza{
+    display: flex;
+    gap: 40px;
+    width: max-content;
+    animation: scroll 10s linear infinite;
+}
+
+
+@keyframes scroll{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes scroll2{
+    from{
+        transform: translateX(-50%);
+    }
+    to{
+        transform: translateX(0%);
+    }
+}

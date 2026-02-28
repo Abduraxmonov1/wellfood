@@ -1,0 +1,101 @@
+.sec3-left{
+     width: 86%;
+   margin: auto;
+   color: white;
+   margin-top: 70px;
+   margin-left: 70px;
+}
+.sec3-container{
+    background-color: #0E1317;
+    padding: 50px ;
+    margin-top: -6.5px;
+     position: relative;   /* MUHIM */
+    padding: 50px;
+    margin-top: -6.5px;
+    background-color: #0E1317;
+    overflow: hidden;     /* blur tashqariga chiqmasligi uchun */
+    z-index: 1;
+} 
+
+.sec3-container::before{
+   
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: url(./17.svg) no-repeat center/cover;
+
+    filter: blur(10px);
+    transform: scale(1.1);
+
+    z-index: -2;
+}
+.sec3-container::after{
+     content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(14, 19, 23, 0.6);
+    z-index: -1;
+}
+
+
+.special{
+    width: 580px;
+    font-family: 'Bebas Neue';
+    font-size: 70px;
+    margin-top: 30px;
+}
+
+.grilledD{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFB936;
+    margin-top: 15px;
+}
+.grilled{
+    font-family: 'Bebas Neue';
+    font-size: 25px;
+}
+.pricE{
+    font-family: 'Bebas Neue';
+    font-size: 40px;
+    color: #FFB936;
+    margin-top: -10px;
+}
+.deliciousP{
+    width: 450px;
+    margin-top: 10px;
+}
+
+.order-btn{
+    font-family: 'Bebas Neue';
+    cursor: pointer;
+    width: 155px;
+    height: 50px;
+    font-size: 20px;
+    margin-top: 45px;
+    color: white;
+    background-color: #EC3D08;
+    border: none;
+    transition: 0.6s;
+}
+
+.order-btn:hover{
+    background-color: #FFB936;
+    color: black;
+    transition: 0.6s;
+}
+
+.svg19{
+    width: 600px;
+   
+}
+.sec3-main{
+    display: flex;
+}
+
+.sec3-right{
+    margin-top: 100px;
+}
+

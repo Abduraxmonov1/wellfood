@@ -1,0 +1,97 @@
+.pDish{
+  font-family: 'Bebas Neue';
+  font-size: 22px;
+  color: #EC3D08;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 100px;
+}
+
+.explorePM{
+  font-family: 'Bebas Neue';
+  font-size: 50px;
+  max-width: 700px;
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+.sec7-card{
+    border: 3px solid;
+    width: 300px;
+    height: 370px;
+}
+.svg30{
+    margin-left: 45px;
+    margin-top: 35px;
+}
+.stars{
+    display: flex;
+    gap: 10px;
+    margin-left: 60px;
+    margin-top: 10px;
+}
+.svg31{
+    width: 20px;
+}
+.starsT{
+    color: #696969;
+}
+
+.FRESH{
+     font-family: 'Bebas Neue';
+     text-align: center;
+     font-size: 29px;
+     margin-top: 13px;
+}
+.sec7-price{
+    display: flex;
+    margin-top: 5px;
+    gap: 5px;
+    margin-left: 118px;  
+}
+.elli{
+    text-decoration: line-through;
+    color: #696969;
+}
+.ybesh{
+    color: #EC3D08;  
+}
+
+.sec7-cards{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.sec7-card {
+    border: 3px solid #eee;
+    width: 300px;
+    height: 370px;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    background: white;
+}
+
+/* HOVER */
+.sec7-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    border-color: #EC3D08;
+}
+
+/* Image smooth zoom */
+.sec7-card img {
+    transition: transform 0.4s ease;
+}
+
+.sec7-card:hover img {
+    transform: scale(1.08);
+}
+
+.svg36{
+    margin-left: 120px;
+}
+.sec7-container{
+    height: 1280px;
+}

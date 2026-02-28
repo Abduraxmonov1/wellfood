@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #100b0b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 80px;
+    font-family: 'Bebas Neue';
+}
+
+.svg1{
+    cursor: pointer;
+}
+
+.call{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Search{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.headerN{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 20px;
+}
+
+.headerA{
+    text-decoration: none;
+    color: white;
+}
+.svg3{
+    width: 22px;
+    cursor: pointer;
+}
+.svg4{
+    width: 25px;
+    cursor: pointer;
+}
+.svg5{
+    width: 18px;
+    margin-top: -40px;
+    margin-left: -22px;
+    cursor: pointer;
+}
+
+.Book{
+    width: 148px;
+    height: 52px;
+    background-color: #EC3D08;
+    border: none;
+    color: white;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.6s;
+    font-family: 'Bebas Neue';
+    font-size: 20px;
+}
+.Book:hover{
+    background-color: #FFB936;
+    color: black;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.app-container{
+    overflow: hidden;
+}

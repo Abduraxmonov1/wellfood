@@ -1,0 +1,60 @@
+.why{
+    font-family: 'Bebas Neue';
+    color: #EC3D08;
+    font-size: 22px;
+}
+
+.OFFER{
+    font-family: 'Bebas Neue';
+    font-size: 58px;
+}
+.WELCOME{
+    color: #696969;
+    margin-top: 15px;
+}
+
+.sec5-main{
+    width: 86%;
+    margin: auto;
+    display: flex;
+}
+
+.sec5-left{
+    width: 530px;
+    margin-top: 200px;
+}
+
+.LEARN{
+    font-family: 'Bebas Neue';
+    width: 177px;
+    height: 52px;
+    margin-top: 50px;
+    border: none;
+    background-color: #EC3D08;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.6s;
+    color: white;
+
+}
+.LEARN:hover{
+    background-color: #FFB936;
+    color: black;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.svg25{
+    margin-top: 55px;
+}
+
+.sec5-container{
+    background-color: #F4F1EA;
+    width: 100%;
+    margin-top: -36px;
+}
+
+.svg26{
+    margin-top: 190px;
+    margin-left: 150px;
+}
